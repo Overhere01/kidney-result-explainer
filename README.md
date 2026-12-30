@@ -2,6 +2,8 @@
 
 An interactive page that shows why the same blood test can mean different things for different people. Set a sex, age and creatinine value, and see the estimated kidney score, its stage and how far off it could be.
 
+**Try it in your browser:** https://overhere01.github.io/kidney-result-explainer/
+
 > **For learning only, not for diagnosis.** If you're worried about a kidney result, ask your doctor.
 
 ## An example
